@@ -1,19 +1,29 @@
-<p align="center">
-  <img src="https://everybytelabs.com/icon-192.png" width="72" height="72" alt="Everybyte Labs">
-</p>
+<div align="center">
 
-<h3 align="center">Everybyte Labs</h3>
-<p align="center">Small, careful apps.</p>
+<img src="https://everybytelabs.com/icon-192.png" width="64" height="64" alt="Everybyte Labs">
 
----
+### Everybyte Labs
 
-### Apps
+Small, careful apps.
 
-<img src="https://everybytelabs.com/apps/peelie.png" width="40" height="40" align="left" alt="">
+<br>
 
-**[Peelie](https://getpeelie.com)**  
-A sticker studio for journal lovers. Find or upload images, remove backgrounds, lay them out on a sheet and print true-size.
+<table>
+  <tr>
+    <td align="center" width="220">
+      <br>
+      <a href="https://getpeelie.com"><img src="https://everybytelabs.com/apps/peelie.png" width="56" height="56" alt="Peelie"></a>
+      <br><br>
+      <a href="https://getpeelie.com"><b>Peelie</b></a>
+      <br>
+      <sub>A sticker studio for journal lovers</sub>
+      <br><br>
+    </td>
+  </tr>
+</table>
 
-### Elsewhere
+<br>
 
-[everybytelabs.com](https://everybytelabs.com) · [hello@everybytelabs.com](mailto:hello@everybytelabs.com)
+<sub><a href="https://everybytelabs.com">everybytelabs.com</a> &nbsp;·&nbsp; <a href="mailto:hello@everybytelabs.com">hello@everybytelabs.com</a></sub>
+
+</div>
