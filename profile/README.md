@@ -9,9 +9,10 @@
 
 ### Apps
 
-| | |
-|---|---|
-| <img src="https://everybytelabs.com/apps/peelie.png" width="40" height="40" alt=""> | **[Peelie](https://getpeelie.com)**: a sticker studio for journal lovers. Find or upload images, remove backgrounds, lay them out on a sheet and print true-size. |
+<img src="https://everybytelabs.com/apps/peelie.png" width="40" height="40" align="left" alt="">
+
+**[Peelie](https://getpeelie.com)**  
+A sticker studio for journal lovers. Find or upload images, remove backgrounds, lay them out on a sheet and print true-size.
 
 ### Elsewhere
 
