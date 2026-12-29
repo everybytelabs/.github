@@ -19,6 +19,15 @@ Small, careful apps.
       <sub>A sticker studio for journal lovers</sub>
       <br><br>
     </td>
+    <td align="center" width="220">
+      <br>
+      <a href="https://baeboard.everybytelabs.com"><img src="https://everybytelabs.com/apps/baeboard.png" width="56" height="56" alt="Baeboard"></a>
+      <br><br>
+      <a href="https://baeboard.everybytelabs.com"><b>Baeboard</b></a>
+      <br>
+      <sub>Vision boards you make together</sub>
+      <br><br>
+    </td>
   </tr>
 </table>
 
