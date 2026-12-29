@@ -21,9 +21,9 @@ Small, careful apps.
     </td>
     <td align="center" width="220">
       <br>
-      <a href="https://baeboard.everybytelabs.com"><img src="https://everybytelabs.com/apps/baeboard.png" width="56" height="56" alt="Baeboard"></a>
+      <a href="https://baeboard.com"><img src="https://everybytelabs.com/apps/baeboard.png" width="56" height="56" alt="Baeboard"></a>
       <br><br>
-      <a href="https://baeboard.everybytelabs.com"><b>Baeboard</b></a>
+      <a href="https://baeboard.com"><b>Baeboard</b></a>
       <br>
       <sub>Vision boards you make together</sub>
       <br><br>
